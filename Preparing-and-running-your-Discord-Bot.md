@@ -1,5 +1,11 @@
 Before you can start using your bot, you'll need to set up several things on Discord and configure some files on your computer. Don't worry, this guide will walk you through each step carefully.
 
+## Prerequisites
+
+- [Node.js 22+](https://nodejs.org/) installed on your computer.
+- (Advanced - Technical) `discord.js` v14 or newer and `dotenv`
+- (Advanced - Technical) Docker if you are deploying to a remote server or your local server.
+
 ## Prepare your bot
 
 ### "Step 0": Inviting your bot to the server
