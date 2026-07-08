@@ -42,7 +42,7 @@ By default, the custom widget editor is hidden from view. We are going to execut
 2. Look at the top of the complex panel that just popped up and click on the tab labeled Console.
 3. Copy the exact block of code below, paste it into the blank line at the very bottom of the console, and press Enter:
 
-```
+```javascript
 let _mods = webpackChunkdiscord_developers.push([[Symbol()],{},r=>r.c]);
 webpackChunkdiscord_developers.pop();
 
