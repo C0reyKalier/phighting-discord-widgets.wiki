@@ -67,7 +67,7 @@ findByProps("getAll").getAll().find(e=>e.getName() === "ApexExperimentStore").cr
 4. Go back to the Applications page (located in the top left of the page). **DO NOT** refresh the page or click on the "Back/Forward" button on your browser.
 5. Re-enter the application, and look over to the left sidebar of the page. In the "Games" tab. you should be able to see the "Widget" button appearing.
 
-### Step 4: Design Your Custom Layout
+### Step 4: Design your custom layout
 
 Now comes the creative part. Inside your newly revealed Widget tab, you can customize exactly what your profile display looks like.
 
