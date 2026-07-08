@@ -28,7 +28,11 @@ Your bot and widget belongs to an Application. This is where you can customize h
     - **NOTE:** Your application's name, along with its icon will be used as the Widget's name and icon, so choose a name that you want to be featured on your profile!
 5. Check the box to agree to the developer terms and click Create.
 
-#### Step 2: Unlock the hidden "Widget" menu
+#### Step 2: Request to use the Social SDK
+
+In order to use the Widget, you have to use the Social SDK. In the left sidebar, head to **Games** - Social SDK. Here you will be forced to fill out information about your "company". You can fill this with whatever you like, as long as it is required in the Required fields marked with a "*". After filling in the "necessary information", check the checkbox at the bottom labelled "I consent" and press Submit.
+
+#### Step 3: Unlock the hidden "Widget" menu
 
 By default, the custom widget editor is hidden from view. We are going to execute a command which will push the website to reveal it to us using your browser's console.
 
@@ -61,6 +65,16 @@ findByProps("getAll").getAll().find(e=>e.getName() === "ApexExperimentStore").cr
 4. Go back to the Applications page (located in the top left of the page). **DO NOT** refresh the page or click on the "Back/Forward" button on your browser.
 5. Re-enter the application, and look over to the left sidebar of the page. In the "Games" tab. you should be able to see the "Widget" button appearing.
 
-#### Step 3: Design Your Custom Layout
+#### Step 4: Design Your Custom Layout
 
 Now comes the creative part. Inside your newly revealed Widget tab, you can customize exactly what your profile display looks like.
+
+These are the most important aspects of the Widget for it to be able to be displayed on your profile:
+- Widget Top: This allows you to add a title, some subtitle descriptions (up to 3), and an icon image (which supports animated GIFs if you want your profile to pop!).
+- Widget Bottom: Perfect for adding customized stat numbers or featured items, depending on your preferred layout!
+- Add Widget Preview: This is a placeholder widget preview sitting in your "Add Widget" menu. Even though it is not shown publicly, adding an image will help anyone who is using this (including you!) to recognize the widget by just looking at the character alone.
+- Mini Profile: This is a smaller preview of your widget when someone opens up your Mini Profile. It is highly recommended to feature your name/username and your featured Phighter for this Mini Widget.
+
+> **Author's Note:** Guide on how you can design your widget will be added later in a future update to this wiki. It is highly recommended to use the pre-made templates in this repo if you are planning to use this repository's bot alongside the Widget.
+
+Once you are completely satisfied with your layout, make sure to click the Save Changes and Publish button at the top of the screen.
