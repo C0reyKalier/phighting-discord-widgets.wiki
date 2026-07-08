@@ -2,11 +2,13 @@ Your bot and widget belongs to an Application. This is where you can customize h
 
 ## Setting up your Widget using an extension (Recommended)
 
+### Download the extension from GitHub
+
 1. Download or clone https://github.com/TheCreativeGod/Discord-Widgets-Extension
 2. **Chrome / Edge / Brave**: `chrome://extensions` → Enable Developer Mode → Load unpacked → select the `chrome-extension/` folder
 3. **Firefox**: `about:debugging#/runtime/this-firefox` → Load Temporary Add-on → select `firefox-extension/manifest.json`
 
-#### Import the widget layout and configure redirect
+### Import the widget layout
 
 1. Go to https://discord.com/developers/applications and reload the page once after installing the extension
 2. Click the **Widget Creator** button in the bottom-right corner
@@ -19,7 +21,7 @@ Your bot and widget belongs to an Application. This is where you can customize h
 
 ## Setting up your Widget (manually)
 
-#### Step 1: Create a Developer Application
+### Step 1: Create a Developer Application
 
 1. Open your web browser on a computer and head to [Discord Developer Portal](https://discord.com/developers/applications)
 2. Log in with your usual Discord account credentials if prompted.
@@ -28,11 +30,11 @@ Your bot and widget belongs to an Application. This is where you can customize h
     - **NOTE:** Your application's name, along with its icon will be used as the Widget's name and icon, so choose a name that you want to be featured on your profile!
 5. Check the box to agree to the developer terms and click Create.
 
-#### Step 2: Request to use the Social SDK
+### Step 2: Request to use the Social SDK
 
 In order to use the Widget, you have to use the Social SDK. In the left sidebar, head to **Games** - Social SDK. Here you will be forced to fill out information about your "company". You can fill this with whatever you like, as long as it is required in the Required fields marked with a "*". After filling in the "necessary information", check the checkbox at the bottom labelled "I consent" and press Submit.
 
-#### Step 3: Unlock the hidden "Widget" menu
+### Step 3: Unlock the hidden "Widget" menu
 
 By default, the custom widget editor is hidden from view. We are going to execute a command which will push the website to reveal it to us using your browser's console.
 
@@ -65,7 +67,7 @@ findByProps("getAll").getAll().find(e=>e.getName() === "ApexExperimentStore").cr
 4. Go back to the Applications page (located in the top left of the page). **DO NOT** refresh the page or click on the "Back/Forward" button on your browser.
 5. Re-enter the application, and look over to the left sidebar of the page. In the "Games" tab. you should be able to see the "Widget" button appearing.
 
-#### Step 4: Design Your Custom Layout
+### Step 4: Design Your Custom Layout
 
 Now comes the creative part. Inside your newly revealed Widget tab, you can customize exactly what your profile display looks like.
 
