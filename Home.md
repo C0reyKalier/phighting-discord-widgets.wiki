@@ -1,5 +1,3 @@
-> ⚠️ **NOTE!**: This wiki is still in a heavy W.I.P. Some contents might change as the guide is being completed.
-
 Welcome to the PHIGHTING! x Discord (Unofficial) Widget Wiki! This wiki will serve as a guide and documentation to help you understand how to use this repository to build your widget and show off your stats to your friends!
 
 ---
