@@ -2,13 +2,13 @@ Your bot and widget belongs to an Application. This is where you can customize h
 
 ## Setting up your Widget using an extension (Recommended)
 
-### Download the extension from GitHub
+### Step 1: Download the extension from GitHub
 
 1. Download or clone https://github.com/TheCreativeGod/Discord-Widgets-Extension
 2. **Chrome / Edge / Brave**: `chrome://extensions` → Enable Developer Mode → Load unpacked → select the `chrome-extension/` folder
 3. **Firefox**: `about:debugging#/runtime/this-firefox` → Load Temporary Add-on → select `firefox-extension/manifest.json`
 
-### Import the widget layout
+### Step 2: Import the widget layout
 
 1. Go to https://discord.com/developers/applications and reload the page once after installing the extension
 2. Click the **Widget Creator** button in the bottom-right corner
