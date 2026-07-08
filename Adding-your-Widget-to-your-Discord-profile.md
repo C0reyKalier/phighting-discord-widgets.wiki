@@ -29,7 +29,8 @@ addWidget("APPLICATION_ID")
 > **NOTE:** Replace the `APPLICATION_ID` in the bottom of the command with your Application ID.
 
 5. In the Web browser client, head over to your Discord profile, click "Edit Profile" and then click on "Add Widget" located in the top right of your profile.
-6. 
+6. Look for the widget that you have just created, and click on it to add it to your profile.
+7. After adding, click on "Save" at the bottom of your profile to save the changes!
 
 ## Adding directly to your profile via your modded Discord client (e.g [Vencord](https://vencord.dev))
 
