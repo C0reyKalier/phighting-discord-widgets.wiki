@@ -17,7 +17,7 @@ Your bot and widget belongs to an Application. This is where you can customize h
 
 > **Note:** After importing, all data fields will appear **empty** — this is expected. The bot hasn't pushed any stats yet. Click the **pencil icon** on each data field to confirm the mapping is correct.
 
-### Setting up your Widget (manually)
+## Setting up your Widget (manually)
 
 #### Step 1: Create a Developer Application
 
