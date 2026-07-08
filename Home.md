@@ -34,6 +34,17 @@ Welcome to the PHIGHTING! x Discord (Unofficial) Widget Wiki! This wiki will ser
 
 ---
 
+## Table of Contents
+
+- Home (You are here!)
+- [Setting up your Widget](https://github.com/C0reyKalier/phighting-discord-widgets/wiki/Setting-up-your-Widget)
+- [Preparing and running your Discord Bot](https://github.com/C0reyKalier/phighting-discord-widgets/wiki/Preparing-and-running-your-Discord-Bot)
+- [Adding your Widget to your Discord profile](https://github.com/C0reyKalier/phighting-discord-widgets/wiki/Adding-your-Widget-to-your-Discord-profile)
+- [Sharing access to your Widget](https://github.com/C0reyKalier/phighting-discord-widgets/wiki/Sharing-access-to-your-Widget)
+- [Frequently Asked Questions](https://github.com/C0reyKalier/phighting-discord-widgets/wiki/Frequently-Asked-Questions)
+
+---
+
 ## Known issues
 
 You can file an issue in the [Issues page](https://github.com/C0reyKalier/phighting-discord-widgets/issues) or contribute via [pull requests.](https://github.com/C0reyKalier/phighting-discord-widgets/pulls) Since this project is still in heavy W.I.P, any issues or contributions are very helpful for the project to be accessible for the broader fans in the community.
