@@ -24,7 +24,7 @@ Welcome to the PHIGHTING! x Discord (Unofficial) Widget Wiki! This wiki will ser
 
 ## Planned Features and TODOs
 
-- [ ] More comprehensive and friendly guide to set up **[PRIORITY]**
+- [x] More comprehensive and friendly guide to set up **[PRIORITY]**
 - [ ] Polished UX for the Discord Bot **[PRIORITY]**
 - [ ] Support for the second type of the Widget (4 featured images) **[PRIORITY]**
 - [ ] Standalone (Win32) program for Windows
