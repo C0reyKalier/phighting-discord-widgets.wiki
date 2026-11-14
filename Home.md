@@ -4,7 +4,7 @@ Welcome to the PHIGHTING! x Discord (Unofficial) Widget Wiki! This wiki will ser
 
 ## Disclaimers
 
-1. This repository uses an experiment called Widgets v2. It is currently an experimental/alpha feature in Discord and requires utilizing the Developer Portal console and direct API manipulation. Because it is experimental, Discord may change endpoints or restrictions, or disable it completely at any time.
+1. This repository uses an experiment on Discord called Widgets v2. Prior to late July 2026, users could create applications with the widget experiments enabled. Since then, Discord [ended the Widgets experiment](https://web.archive.org/web/20260728010848/https://support-dev.discord.com/hc/en-us/articles/42261641635351-Game-Stats-Widget-Experiment) and users could not create new applications with the Widget experiment enabled anymore. However, current, existing Widgets will still work normally, and recent leaks indicate that [Discord could bring Game Widgets back for users to create](https://x.com/WumpusCentral/status/2117662420646666737).
 
 2. This widget needs a browser or a modded Discord desktop client (e.g [Vencord](https://vencord.dev)) for you to be able to add it to your profile via DevTools. That means you will be asked to paste prepared code into the Developer Tools console.
     - Be careful: bad actors can use a fake or changed command to steal your Discord account. If you paste a dangerous script, someone could take over your account, read your messages, and act as you.
@@ -19,14 +19,14 @@ Welcome to the PHIGHTING! x Discord (Unofficial) Widget Wiki! This wiki will ser
 - Automatically finding your linked Roblox account via Bloxlink API
 - Lots of stats to feature on your widget
 - Wide range of customization (Custom order of stats, toggling stats icon on/off (if supported)
+- Multi-user support using a local database file
 
 ---
 
 ## Planned Features and TODOs
 
 - [x] More comprehensive and friendly guide to set up **[PRIORITY]**
-- [ ] Polished UX for the Discord Bot **[PRIORITY]**
-- [ ] Support for the second type of the Widget (4 featured images) **[PRIORITY]**
+- [x] Polished UX for the Discord Bot **[PRIORITY]**
 - [ ] Standalone (Win32) program for Windows
 - [ ] Add Android support via Termux using dialog and curl
 
